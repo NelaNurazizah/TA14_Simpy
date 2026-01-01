@@ -1,0 +1,6 @@
+simpy
+pandas
+matplotlib
+streamlit
+jupyter
+numpy
